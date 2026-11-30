@@ -5,7 +5,7 @@ Sistem untuk mencatat transaksi pemesanan pelanggan, mengelola/membersihkan data
 ## Anggota Tim
 * M. Dava Alaika
 * Sulthoni Hafizh
-* Alfi Annas
+* Alfi Anaas
 
 ## Branch & Fitur
 * `feature/Main` (Tampilan Klasifikasi Popularitas)
