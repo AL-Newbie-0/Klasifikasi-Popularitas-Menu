@@ -8,12 +8,11 @@ Sistem untuk mencatat transaksi pemesanan pelanggan, mengelola/membersihkan data
 * Alfi Annas
 
 ## Branch & Fitur
-* `feature/place-order` (Pemesanan Menu & Pencatatan Transaksi)
-* `feature/train-model` (Pelatihan Model Decision Tree)
-* `feature/preprocess-dataset` (Preprocessing & Pembersihan Dataset)
-* `feature/ranking-menu` (Perankingan Menu Terpopuler)
-* `feature/view-popularity` (Tampilan Klasifikasi Popularitas)
-* `feature/export-log` (Ekspor Log Aktivitas)
+* `feature/Main` (Tampilan Klasifikasi Popularitas)
+* `feature/PlaceOrder` (Pemesanan Menu & Pencatatan Transaksi)
+* `feature/DatasetManager` (Pelatihan Model Decision Tree)
+* `feature/DrinkPopularity` (Perankingan Menu Terpopuler)
+* `feature/DrinkRankkingExporter` (Ekspor Log Aktivitas)
 
 ## Cara Menjalankan
 1. Clone repository: `git clone https://github.com/AL-Newbie-0/Klasifikasi-Popularitas-Menu.git`
