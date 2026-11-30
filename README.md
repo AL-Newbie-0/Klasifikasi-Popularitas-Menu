@@ -3,9 +3,9 @@
 Sistem untuk mencatat transaksi pemesanan pelanggan, mengelola/membersihkan dataset, melatih model Decision Tree, merangking popularitas menu, melihat hasil klasifikasi, dan mengekspor log aktivitas.
 
 ## Anggota Tim
-* M. Dava Alaika
-* Sulthoni Hafizh
-* Alfi Anaas
+* M. Dava Alaika (membuat program java)
+* Sulthoni Hafizh Pinapan Hasibuan (kompilasi dan pengecekan program)
+* Alfi Anaas (Mengatur repository github)
 
 ## Branch & Fitur
 * `feature/Main` (Tampilan Klasifikasi Popularitas)
@@ -17,4 +17,4 @@ Sistem untuk mencatat transaksi pemesanan pelanggan, mengelola/membersihkan data
 ## Cara Menjalankan
 1. Clone repository: `git clone https://github.com/AL-Newbie-0/Klasifikasi-Popularitas-Menu.git`
 2. Buka folder proyek di IDE/editor kode (seperti VS Code, IntelliJ IDEA, atau Eclipse)
-3. Kompilasi dan jalankan kelas-kelas Java yang tersedia (`Customer`, `Menu`, `Transaksi`, `Dataset`, `DecisionTreeModel`, `Owner`, `LogAktivitas`)
+3. Kompilasi dan jalankan kelas Main.java
